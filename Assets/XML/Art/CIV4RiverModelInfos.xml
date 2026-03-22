@@ -1,0 +1,1035 @@
+<?xml version="1.0"?>
+<!-- edited with XMLSPY v2004 rel. 2 U (http://www.xmlspy.com) by tomw (Firaxis Games) -->
+<!-- Sid Meier's Civilization 4 -->
+<!-- Copyright Firaxis Games 2005 -->
+<!-- -->
+<!-- River art path information -->
+<Civ4RiverModelInfos xmlns="x-schema:CIV4ArtDefinesSchema.xml">
+	<RiverModelInfos>
+		<!-- RiverMod			START till END	(there are now four different models per original model, one for every direction a river flows)				Inyah		-->	
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River00aNS.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border00a.dds</BorderFile>
+			<TextureIndex>0</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S</Connections>
+			<Rotations>0</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River00aWO.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border00a.dds</BorderFile>
+			<TextureIndex>0</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S</Connections>
+			<Rotations>90</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River00aSN.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border00a.dds</BorderFile>
+			<TextureIndex>0</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S</Connections>
+			<Rotations>180</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River00aOW.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border00a.dds</BorderFile>
+			<TextureIndex>0</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S</Connections>
+			<Rotations>270</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River00bNS.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border00a.dds</BorderFile>
+			<TextureIndex>1</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S</Connections>
+			<Rotations>0</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River00bWO.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border00a.dds</BorderFile>
+			<TextureIndex>1</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S</Connections>
+			<Rotations>90</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River00bSN.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border00a.dds</BorderFile>
+			<TextureIndex>1</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S</Connections>
+			<Rotations>180</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River00bOW.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border00a.dds</BorderFile>
+			<TextureIndex>1</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S</Connections>
+			<Rotations>270</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River00cNS.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border00a.dds</BorderFile>
+			<TextureIndex>2</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S</Connections>
+			<Rotations>0</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River00cWO.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border00a.dds</BorderFile>
+			<TextureIndex>2</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S</Connections>
+			<Rotations>90</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River00cSN.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border00a.dds</BorderFile>
+			<TextureIndex>2</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S</Connections>
+			<Rotations>180</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River00cOW.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border00a.dds</BorderFile>
+			<TextureIndex>2</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S</Connections>
+			<Rotations>270</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River00dNS.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border00a.dds</BorderFile>
+			<TextureIndex>3</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S</Connections>
+			<Rotations>0</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River00dWO.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border00a.dds</BorderFile>
+			<TextureIndex>3</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S</Connections>
+			<Rotations>90</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River00dSN.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border00a.dds</BorderFile>
+			<TextureIndex>3</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S</Connections>
+			<Rotations>180</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River00dOW.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border00a.dds</BorderFile>
+			<TextureIndex>3</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S</Connections>
+			<Rotations>270</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River01aNS.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border01a.dds</BorderFile>
+			<TextureIndex>4</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S</Connections>
+			<Rotations>0</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River01aWO.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border01a.dds</BorderFile>
+			<TextureIndex>4</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S</Connections>
+			<Rotations>90</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River01aSN.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border01a.dds</BorderFile>
+			<TextureIndex>4</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S</Connections>
+			<Rotations>180</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River01aOW.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border01a.dds</BorderFile>
+			<TextureIndex>4</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S</Connections>
+			<Rotations>270</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River01bNS.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border01b.dds</BorderFile>
+			<TextureIndex>5</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S</Connections>
+			<Rotations>0</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River01bWO.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border01b.dds</BorderFile>
+			<TextureIndex>5</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S</Connections>
+			<Rotations>90</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River01bSN.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border01b.dds</BorderFile>
+			<TextureIndex>5</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S</Connections>
+			<Rotations>180</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River01bOW.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border01b.dds</BorderFile>
+			<TextureIndex>5</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S</Connections>
+			<Rotations>270</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River01cNS.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border01c.dds</BorderFile>
+			<TextureIndex>6</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S</Connections>
+			<Rotations>0</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River01cWO.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border01c.dds</BorderFile>
+			<TextureIndex>6</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S</Connections>
+			<Rotations>90</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River01cSN.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border01c.dds</BorderFile>
+			<TextureIndex>6</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S</Connections>
+			<Rotations>180</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River01cOW.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border01c.dds</BorderFile>
+			<TextureIndex>6</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S</Connections>
+			<Rotations>270</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River01dNS.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border01d.dds</BorderFile>
+			<TextureIndex>7</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S</Connections>
+			<Rotations>0</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River01dWO.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border01d.dds</BorderFile>
+			<TextureIndex>7</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S</Connections>
+			<Rotations>90</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River01dSN.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border01d.dds</BorderFile>
+			<TextureIndex>7</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S</Connections>
+			<Rotations>180</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River01dOW.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border01d.dds</BorderFile>
+			<TextureIndex>7</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S</Connections>
+			<Rotations>270</Rotations>
+		</RiverModelInfo>
+	<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River01eNS.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border01e.dds</BorderFile>
+			<TextureIndex>8</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S</Connections>
+			<Rotations>0</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River01eWO.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border01e.dds</BorderFile>
+			<TextureIndex>8</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S</Connections>
+			<Rotations>90</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River01eSN.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border01e.dds</BorderFile>
+			<TextureIndex>8</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S</Connections>
+			<Rotations>180</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River01eOW.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border01e.dds</BorderFile>
+			<TextureIndex>8</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S</Connections>
+			<Rotations>270</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River01fNS.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border01f.dds</BorderFile>
+			<TextureIndex>9</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S</Connections>
+			<Rotations>0</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River01fWO.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border01f.dds</BorderFile>
+			<TextureIndex>9</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S</Connections>
+			<Rotations>90</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River01fSN.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border01f.dds</BorderFile>
+			<TextureIndex>9</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S</Connections>
+			<Rotations>180</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River01fOW.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border01f.dds</BorderFile>
+			<TextureIndex>9</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S</Connections>
+			<Rotations>270</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River01gNS.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border01g.dds</BorderFile>
+			<TextureIndex>10</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S</Connections>
+			<Rotations>0</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River01gWO.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border01g.dds</BorderFile>
+			<TextureIndex>10</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S</Connections>
+			<Rotations>90</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River01gSN.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border01g.dds</BorderFile>
+			<TextureIndex>10</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S</Connections>
+			<Rotations>180</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River01gOW.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border01g.dds</BorderFile>
+			<TextureIndex>10</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S</Connections>
+			<Rotations>270</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River01hNS.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border01h.dds</BorderFile>
+			<TextureIndex>11</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>NS</Connections>
+			<Rotations>0</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River01hWO.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border01h.dds</BorderFile>
+			<TextureIndex>11</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S</Connections>
+			<Rotations>90</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River01hSN.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border01h.dds</BorderFile>
+			<TextureIndex>11</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S</Connections>
+			<Rotations>180</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River01hOW.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border01h.dds</BorderFile>
+			<TextureIndex>11</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S</Connections>
+			<Rotations>270</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River02aNS.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border02a.dds</BorderFile>
+			<TextureIndex>12</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S W</Connections>
+			<Rotations>0</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River02aWO.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border02a.dds</BorderFile>
+			<TextureIndex>12</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S W</Connections>
+			<Rotations>90</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River02aSN.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border02a.dds</BorderFile>
+			<TextureIndex>12</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S W</Connections>
+			<Rotations>180</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River02aOW.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border02a.dds</BorderFile>
+			<TextureIndex>12</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S W</Connections>
+			<Rotations>270</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River02bNS.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border02b.dds</BorderFile>
+			<TextureIndex>13</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S W</Connections>
+			<Rotations>0</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River02bWO.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border02b.dds</BorderFile>
+			<TextureIndex>13</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S W</Connections>
+			<Rotations>90</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River02bSN.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border02b.dds</BorderFile>
+			<TextureIndex>13</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S W</Connections>
+			<Rotations>180</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River02bOW.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border02b.dds</BorderFile>
+			<TextureIndex>13</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S W</Connections>
+			<Rotations>270</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River02cNS.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border02c.dds</BorderFile>
+			<TextureIndex>14</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S W</Connections>
+			<Rotations>0</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River02cWO.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border02c.dds</BorderFile>
+			<TextureIndex>14</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S W</Connections>
+			<Rotations>90</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River02cSN.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border02c.dds</BorderFile>
+			<TextureIndex>14</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S W</Connections>
+			<Rotations>180</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River02cOW.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border02c.dds</BorderFile>
+			<TextureIndex>14</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S W</Connections>
+			<Rotations>270</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River02dNS.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border02d.dds</BorderFile>
+			<TextureIndex>15</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S W</Connections>
+			<Rotations>0</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River02dWO.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border02d.dds</BorderFile>
+			<TextureIndex>15</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S W</Connections>
+			<Rotations>90</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River02dSN.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border02d.dds</BorderFile>
+			<TextureIndex>15</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S W</Connections>
+			<Rotations>180</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River02dOW.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border02d.dds</BorderFile>
+			<TextureIndex>15</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S W</Connections>
+			<Rotations>270</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River02eNS.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border02e.dds</BorderFile>
+			<TextureIndex>16</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S E</Connections>
+			<Rotations>0</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River02eWO.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border02e.dds</BorderFile>
+			<TextureIndex>16</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S E</Connections>
+			<Rotations>90</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River02eSN.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border02e.dds</BorderFile>
+			<TextureIndex>16</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S E</Connections>
+			<Rotations>180</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River02eOW.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border02e.dds</BorderFile>
+			<TextureIndex>16</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S E</Connections>
+			<Rotations>270</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River02eNS.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border02e.dds</BorderFile>
+			<TextureIndex>16</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S E</Connections>
+			<Rotations>0</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River02fWO.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border02f.dds</BorderFile>
+			<TextureIndex>17</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S E</Connections>
+			<Rotations>90</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River02fSN.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border02f.dds</BorderFile>
+			<TextureIndex>17</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S E</Connections>
+			<Rotations>180</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River02fOW.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border02f.dds</BorderFile>
+			<TextureIndex>17</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S E</Connections>
+			<Rotations>270</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River02gNS.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border02g.dds</BorderFile>
+			<TextureIndex>18</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S E</Connections>
+			<Rotations>0</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River02gWO.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border02g.dds</BorderFile>
+			<TextureIndex>18</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S E</Connections>
+			<Rotations>90</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River02gSN.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border02g.dds</BorderFile>
+			<TextureIndex>18</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S E</Connections>
+			<Rotations>180</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River02gOW.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border02g.dds</BorderFile>
+			<TextureIndex>18</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S E</Connections>
+			<Rotations>270</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River02hNS.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border02h.dds</BorderFile>
+			<TextureIndex>19</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S E</Connections>
+			<Rotations>0</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River02hWO.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border02h.dds</BorderFile>
+			<TextureIndex>19</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S E</Connections>
+			<Rotations>90</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River02hSN.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border02h.dds</BorderFile>
+			<TextureIndex>19</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S E</Connections>
+			<Rotations>180</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River02hOW.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border02h.dds</BorderFile>
+			<TextureIndex>19</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>S E</Connections>
+			<Rotations>270</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River03aNS.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border03a.dds</BorderFile>
+			<TextureIndex>20</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S W</Connections>
+			<Rotations>0</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River03aWO.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border03a.dds</BorderFile>
+			<TextureIndex>20</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S W</Connections>
+			<Rotations>90</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River03aSN.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border03a.dds</BorderFile>
+			<TextureIndex>20</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S W</Connections>
+			<Rotations>180</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River03aOW.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border03a.dds</BorderFile>
+			<TextureIndex>20</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S W</Connections>
+			<Rotations>270</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River03bNS.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border03b.dds</BorderFile>
+			<TextureIndex>21</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S W</Connections>
+			<Rotations>0</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River03bWO.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border03b.dds</BorderFile>
+			<TextureIndex>21</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S W</Connections>
+			<Rotations>90</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River03bSN.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border03b.dds</BorderFile>
+			<TextureIndex>21</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S W</Connections>
+			<Rotations>180</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River03bOW.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border03b.dds</BorderFile>
+			<TextureIndex>21</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S W</Connections>
+			<Rotations>270</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River03bNS.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border03b.dds</BorderFile>
+			<TextureIndex>21</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N E S</Connections>
+			<Rotations>0</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River03cWO.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border03c.dds</BorderFile>
+			<TextureIndex>22</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N E S</Connections>
+			<Rotations>90</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River03cSN.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border03c.dds</BorderFile>
+			<TextureIndex>22</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N E S</Connections>
+			<Rotations>180</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River03cOW.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border03c.dds</BorderFile>
+			<TextureIndex>22</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N E S</Connections>
+			<Rotations>270</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River03dNS.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border03d.dds</BorderFile>
+			<TextureIndex>23</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>W S E</Connections>
+			<Rotations>0</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River03dWO.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border03d.dds</BorderFile>
+			<TextureIndex>23</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>W S E</Connections>
+			<Rotations>90</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River03dSN.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border03d.dds</BorderFile>
+			<TextureIndex>23</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>W S E</Connections>
+			<Rotations>180</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River03dOW.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border03d.dds</BorderFile>
+			<TextureIndex>23</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>W S E</Connections>
+			<Rotations>270</Rotations>
+		</RiverModelInfo>	
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River04aNS.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border04a.dds</BorderFile>
+			<TextureIndex>24</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S E W</Connections>
+			<Rotations>0</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River04aWO.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border04a.dds</BorderFile>
+			<TextureIndex>24</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S E W</Connections>
+			<Rotations>90</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River04aSN.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border04a.dds</BorderFile>
+			<TextureIndex>24</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S E W</Connections>
+			<Rotations>180</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River04aOW.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border04a.dds</BorderFile>
+			<TextureIndex>24</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S E W</Connections>
+			<Rotations>270</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River04bNS.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border04b.dds</BorderFile>
+			<TextureIndex>25</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S E W</Connections>
+			<Rotations>0</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River04bWO.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border04b.dds</BorderFile>
+			<TextureIndex>25</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S E W</Connections>
+			<Rotations>90</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River04bSN.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border04b.dds</BorderFile>
+			<TextureIndex>25</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S E W</Connections>
+			<Rotations>180</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River04bOW.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border04b.dds</BorderFile>
+			<TextureIndex>25</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S E W</Connections>
+			<Rotations>270</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River04cNS.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border04c.dds</BorderFile>
+			<TextureIndex>26</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S E W</Connections>
+			<Rotations>0</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River04cWO.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border04c.dds</BorderFile>
+			<TextureIndex>26</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S E W</Connections>
+			<Rotations>90</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River04cSN.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border04c.dds</BorderFile>
+			<TextureIndex>26</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S E W</Connections>
+			<Rotations>180</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River04cOW.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border04c.dds</BorderFile>
+			<TextureIndex>26</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S E W</Connections>
+			<Rotations>270</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River04dNS.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border04d.dds</BorderFile>
+			<TextureIndex>27</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S E W</Connections>
+			<Rotations>0</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River04dWO.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border04d.dds</BorderFile>
+			<TextureIndex>27</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S E W</Connections>
+			<Rotations>90</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River04dSN.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border04d.dds</BorderFile>
+			<TextureIndex>27</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S E W</Connections>
+			<Rotations>180</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River04dOW.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border04d.dds</BorderFile>
+			<TextureIndex>27</TextureIndex>
+			<DeltaType>DELTA_NONE</DeltaType>
+			<Connections>N S E W</Connections>
+			<Rotations>270</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River05aNS.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border05a.dds</BorderFile>
+			<TextureIndex>28</TextureIndex>
+			<DeltaType>DELTA_STRAIGHT</DeltaType>
+			<Connections>N</Connections>
+			<Rotations>0 </Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River05aWO.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border05a.dds</BorderFile>
+			<TextureIndex>28</TextureIndex>
+			<DeltaType>DELTA_STRAIGHT</DeltaType>
+			<Connections>N</Connections>
+			<Rotations>90</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River05aSN.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border05a.dds</BorderFile>
+			<TextureIndex>28</TextureIndex>
+			<DeltaType>DELTA_STRAIGHT</DeltaType>
+			<Connections>N</Connections>
+			<Rotations>180</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River05aOW.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border05a.dds</BorderFile>
+			<TextureIndex>28</TextureIndex>
+			<DeltaType>DELTA_STRAIGHT</DeltaType>
+			<Connections>N</Connections>
+			<Rotations>270</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River05bNS.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border05b.dds</BorderFile>
+			<TextureIndex>29</TextureIndex>
+			<DeltaType>DELTA_CLOCKWISE</DeltaType>
+			<Connections>N</Connections>
+			<Rotations>0</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River05bWO.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border05b.dds</BorderFile>
+			<TextureIndex>29</TextureIndex>
+			<DeltaType>DELTA_CLOCKWISE</DeltaType>
+			<Connections>N</Connections>
+			<Rotations>90</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River05bSN.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border05b.dds</BorderFile>
+			<TextureIndex>29</TextureIndex>
+			<DeltaType>DELTA_CLOCKWISE</DeltaType>
+			<Connections>N</Connections>
+			<Rotations>180</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River05bOW.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border05b.dds</BorderFile>
+			<TextureIndex>29</TextureIndex>
+			<DeltaType>DELTA_CLOCKWISE</DeltaType>
+			<Connections>N</Connections>
+			<Rotations>270</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River05cNS.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border05c.dds</BorderFile>
+			<TextureIndex>30</TextureIndex>
+			<DeltaType>DELTA_COUNTER_CLOCKWISE</DeltaType>
+			<Connections>N</Connections>
+			<Rotations>0</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River05cWO.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border05c.dds</BorderFile>
+			<TextureIndex>30</TextureIndex>
+			<DeltaType>DELTA_COUNTER_CLOCKWISE</DeltaType>
+			<Connections>N</Connections>
+			<Rotations>90</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River05cSN.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border05c.dds</BorderFile>
+			<TextureIndex>30</TextureIndex>
+			<DeltaType>DELTA_COUNTER_CLOCKWISE</DeltaType>
+			<Connections>N</Connections>
+			<Rotations>180</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River05cOW.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border05c.dds</BorderFile>
+			<TextureIndex>30</TextureIndex>
+			<DeltaType>DELTA_COUNTER_CLOCKWISE</DeltaType>
+			<Connections>N</Connections>
+			<Rotations>270</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River05dNS.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border05d.dds</BorderFile>
+			<TextureIndex>31</TextureIndex>
+			<DeltaType>DELTA_CLOCKWISE</DeltaType>
+			<Connections>N E</Connections>
+			<Rotations>0</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River05dWO.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border05d.dds</BorderFile>
+			<TextureIndex>31</TextureIndex>
+			<DeltaType>DELTA_CLOCKWISE</DeltaType>
+			<Connections>N E</Connections>
+			<Rotations>90</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River05dSN.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border05d.dds</BorderFile>
+			<TextureIndex>31</TextureIndex>
+			<DeltaType>DELTA_CLOCKWISE</DeltaType>
+			<Connections>N E</Connections>
+			<Rotations>180</Rotations>
+		</RiverModelInfo>
+		<RiverModelInfo>
+			<ModelFile>Art/Terrain/Routes/Rivers/River05dOW.nif</ModelFile>
+			<BorderFile>Art/Terrain/Routes/Rivers/Border05d.dds</BorderFile>
+			<TextureIndex>31</TextureIndex>
+			<DeltaType>DELTA_CLOCKWISE</DeltaType>
+			<Connections>N E</Connections>
+			<Rotations>270</Rotations>
+		</RiverModelInfo>
+	</RiverModelInfos>
+</Civ4RiverModelInfos>

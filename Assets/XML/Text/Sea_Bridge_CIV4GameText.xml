@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!-- edited with XMLSPY v2004 rel. 2 U (http://www.xmlspy.com) by XMLSPY 2004 Professional Ed. Release 2, Installed Multi + SMP for 3 users (Firaxis Games) -->
+<!-- Sid Meier's Civilization 4 -->
+<!-- Copyright Firaxis Games 2005 -->
+<!-- -->
+<!-- Game Text - New -->
+<Civ4GameText xmlns="http://www.firaxis.com">
+	<TEXT>
+		<Tag>TXT_KEY_BUILD_WOODEN_BRIDGE_NS</Tag>
+		<English>Build a north-south wooden bridge</English>
+		<French>Build a north-south wooden bridge </French>
+		<German>Baue eine Nord-Süd-Holzrücke</German>
+		<Italian>Build a north-south wooden bridge</Italian>
+		<Spanish>Build a north-south wooden bridge</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILD_WOODEN_BRIDGE_EW</Tag>
+		<English>Build an east-west wooden bridge</English>
+		<French>Build an east-west wooden bridge </French>
+		<German>Baue eine Ost-West Holzrücke</German>
+		<Italian>Build an east-west wooden bridge</Italian>
+		<Spanish>Build an east-west wooden bridge</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILD_RAILROAD_BRIDGE_NS</Tag>
+		<English>Build a north-south railroad bridge</English>
+		<French>Build a north-south railroad bridge </French>
+		<German>Baue eine Nord-Süd-Eisenbahnbrücke</German>
+		<Italian>Build a north-south railroad bridge</Italian>
+		<Spanish>Build a north-south railroad bridge</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILD_RAILROAD_BRIDGE_EW</Tag>
+		<English>Build an east-west railroad bridge</English>
+		<French>Build an east-west railroad bridge </French>
+		<German>Baue eine Ost-West-Eisenbahnbrücke</German>
+		<Italian>Build an east-west railroad bridge</Italian>
+		<Spanish>Build an east-west railroad bridge</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_BUILD_RIVER_BRIDGE_HELP</Tag>
+		<English>Requires River</English>
+		<French>Requires River</French>
+		<German>Erfordert Fluss</German>
+		<Italian>Requires River</Italian>
+		<Spanish>Requires River</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_IMPROVEMENT_WOODEN_BRIDGE</Tag>
+		<English>Wooden Bridge</English>
+		<French>Wooden Bridge</French>
+		<German>Holzbrücke</German>
+		<Italian>Wooden Bridge</Italian>
+		<Spanish>Wooden Bridge</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_IMPROVEMENT_WOODEN_BRIDGE_PEDIA</Tag>
+		<English>[TAB]Building a wooden bridge provides land units the ability to cross river plots to reach another land plot safely. Bridges act like roads. Construction of the Bridge is performed by the Riverworker. Wooden brigdes are endangered by fires, floods and usually dont last for centuries.</English>
+		<French>[TAB]Building a wooden bridge provides land units the ability to cross river plots to reach another land plot safely. Bridges act like roads. Construction of the Bridge is performed by the Riverworker. Wooden brigdes are endangered by fires, floods and usually dont last for centuries.</French>
+		<German>[TAB]Eine Holzbrücke erlaubt es Landeinheiten, Flüsse sicher zu überqueren. Sie fungiert als Straßen. Sie wird vom Fluss-Bautrupp gebaut. Holzbrücken sind nciht sehr langliebig, denn sie können leicht Opfer von Überschwemmungen oder Feuern werden.</German>
+		<Italian>[TAB]Building a wooden bridge provides land units the ability to cross river plots to reach another land plot safely. Bridges act like roads. Construction of the Bridge is performed by the Riverworker. Wooden brigdes are endangered by fires, floods and usually dont last for centuries.</Italian>
+		<Spanish>[TAB]Building a wooden bridge provides land units the ability to cross river plots to reach another land plot safely. Bridges act like roads. Construction of the Bridge is performed by the Riverworker. Wooden brigdes are endangered by fires, floods and usually dont last for centuries.</Spanish>
+	</TEXT>
+	<TEXT>
+		<Tag>TXT_KEY_IMPROVEMENT_RAILROAD_BRIDGE_PEDIA</Tag>
+		<English>[TAB]Building a railroad bridge provides land units the ability to cross river plots to reach another land plot safely. Bridges act like railroads, providing a bonus on the speed of a unit. Construction of the Bridge is performed by the Riverworker.</English>
+		<French>[TAB]Building a railroad bridge provides land units the ability to cross river plots to reach another land plot safely. Bridges act like railroads, providing a bonus on the speed of a unit. Construction of the Bridge is performed by the Riverworker.</French>
+		<German>[TAB]Eine Eisenbahnbrücke erlaubt es Landeinheiten, Flüsse sicher zu überqueren. Sie fungiert als Eisenbahnstrecken, und geben einen entsprechenden Bonus auf die Geschwindigkeit von Einheiten. Sie wird vom Fluss-Bautrupp gebaut.</German>
+		<Italian>[TAB]Building a railroad bridge provides land units the ability to cross river plots to reach another land plot safely. Bridges act like railroads, providing a bonus on the speed of a unit roads. Construction of the Bridge is performed by the Riverworker.</Italian>
+		<Spanish>[TAB]Building a railroad bridge provides land units the ability to cross river plots to reach another land plot safely. Bridges act like railroads, providing a bonus on the speed of a unit roads. Construction of the Bridge is performed by the Riverworker.</Spanish>
+	</TEXT>
+</Civ4GameText>
